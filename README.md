@@ -1,4 +1,3 @@
-
 # LeetCode Practice Portfolio
 
 **Name:** Sangeeta Badagi  
@@ -45,4 +44,3 @@ This repository contains my LeetCode problem-solving practice using the C progra
 - Practice data structures and algorithms.
 - Understand time and space complexity.
 - Build a coding portfolio.
-
